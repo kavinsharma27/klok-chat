@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Never back up encrypted API key vault or Tink Android Keystore keyset -->
+    <exclude domain="file" path="datastore/klokchat_key_vault.preferences_pb" />
+    <exclude domain="sharedpref" path="klokchat_tink_keyset_prefs.xml" />
+</full-backup-content>
